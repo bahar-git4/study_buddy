@@ -1,6 +1,6 @@
-# 📚 Study-Buddy - Akıllı Çalışma Ajandası ve Asistanı
+# 📚 Study-Buddy - Akıllı Mobil Ajanda ve Planlayıcı
 
-> Öğrencilerin ve yoğun çalışanların ders programlarını, yapılacaklar listelerini, sınav tarihlerini ve günlük görevlerini tek bir yerden organize edebilmesi için Flutter ile geliştirilmiş modern bir mobil ajanda uygulaması.
+> Öğrencilerin ve yoğun çalışanların ders programlarını, yapılacaklar listelerini, sınav tarihlerini ve günlük görevlerini tek bir yerden organize edebilmesi için Flutter ile geliştirilmiş sade ve kullanışlı bir mobil ajanda uygulaması.
 
 ---
 
@@ -23,10 +23,9 @@ Bu mobil uygulamanın geliştirilmesinde tercih edilen teknolojiler:
 
 ## ✨ Öne Çıkan Özellikler
 
-* **📅 Akıllı Takvim ve Planlayıcı:** Günlük, haftalık ve aylık ders programlarını veya etkinlikleri takip edebilme.
+* **📅 Akıllı Takvim ve Planlayıcı:** Günlük, haftalık ve aylık ders programlarını, etkinlikleri ve önemli tarihleri düzenli bir takvim üzerinde takip edebilme.
 * **✅ Görev ve Ödev Yönetimi (To-Do):** Yapılacaklar listesi oluşturma, görevleri tamamlandı olarak işaretleme ve önceliklendirme.
-* **⏰ Hatırlatıcılar ve Alarmlar:** Önemli sınavlar, teslim tarihleri veya çalışma seansları için bildirim altyapısı.
-* **🎯 Pomodoro / Çalışma Modu (Opsiyonel):** Odaklanma sürelerini artırmak için entegre çalışma sayacı.
+* **⏰ Hatırlatıcılar:** Önemli sınavlar, teslim tarihleri veya günlük yapılacak işler için zaman bazlı bildirim altyapısı.
 * **📱 Modern ve Kullanıcı Dostu Arayüz:** Material Design prensiplerine uygun, sade ve göz yormayan mobil deneyim.
 
 ---
